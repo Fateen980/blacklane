@@ -1,0 +1,1680 @@
+ {
+                "props": {
+                    "pageProps": {
+                        "locales": [
+                            { "path": "/en/", "url": "https://www.blacklane.com/en/", "locale": "en" },
+                            { "path": "/de/", "url": "https://www.blacklane.com/de/", "locale": "de" },
+                            { "path": "/fr/", "url": "https://www.blacklane.com/fr/", "locale": "fr" },
+                            { "path": "/zh/", "url": "https://www.blacklane.com/zh/", "locale": "zh" },
+                            { "path": "/es/", "url": "https://www.blacklane.com/es/", "locale": "es" },
+                            { "path": "/ja/", "url": "https://www.blacklane.com/ja/", "locale": "ja" }
+                        ],
+                        "sections": [
+                            {
+                                "sectionName": "spHeaderComponentWithLinks",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "id": "2omoqwyd8wmcpslavrhlvy",
+                                        "sectionName": "spHeaderComponentWithLinks",
+                                        "title": "Header",
+                                        "links": [
+                                            { "text": "Chauffeur services", "href": "chauffeur-services/" },
+                                            { "text": "City-to-city rides", "href": "city-to-city/" },
+                                            { "text": "Business solutions", "href": "business/" }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "Hero",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "name": "The global chauffeur service",
+                                        "imageUrl": "//images.ctfassets.net/ov8o7v78mnye/40XcaojdSa4Ot3TiEgGO3/adc05c0b37f92d3042034cd25322c41f/Hero_02c.webp",
+                                        "showTrustpilotWidget": true,
+                                        "showBookingWidget": true,
+                                        "cta": false,
+                                        "hideImageOnMobile": false,
+                                        "imageFocus": "center",
+                                        "id": "2snvqqleckvp7lbego4byn",
+                                        "isCityPage": false,
+                                        "isCityToCityPage": false,
+                                        "CTA": false,
+                                        "ctaTargetLink": "",
+                                        "ctaText": "",
+                                        "imageAltText": "Blacklane chauffeur and family standing around a sleek, black Mercedes limo.",
+                                        "sectionName": "Hero",
+                                        "videoSources": null,
+                                        "fullSizeBackgroundContainerProps": {
+                                            "style": { "--desktop-aspect-ratio": "3.6" }
+                                        }
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "DownloadAppQr",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "anchorElementId": "2nf3pyo6znqbutrrr0cibo",
+                                        "title": "Effortless travel at your fingertips",
+                                        "description": "Book, track and manage your journey easily on our Blacklane app.",
+                                        "sectionName": "DownloadAppQr",
+                                        "qrCodeImage": "//images.ctfassets.net/ov8o7v78mnye/4qZi5AXwLS3ciw4lUtd4DC/68e6b66dbacbe330be3bac30cb6e7d0a/app_qrcode.svg"
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "Partners",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "id": "7ympty8tbezuppsaygzjzg",
+                                        "description": "Click to learn more about our sustainability partners",
+                                        "isDark": false,
+                                        "link": "https://www.blacklane.com/en/sustainability/",
+                                        "logos": [
+                                            {
+                                                "alt": "South Pole Logo",
+                                                "name": "South Pole Logo",
+                                                "src": "//images.ctfassets.net/ov8o7v78mnye/aY85vgdLTCPa0RodsWvgn/6151e366fd4746e14071850dba18f3e3/south-pole.svg"
+                                            },
+                                            {
+                                                "alt": "Leaders for climate action logo",
+                                                "name": "Leaders for climate action logo",
+                                                "src": "//images.ctfassets.net/ov8o7v78mnye/4n6hI73ApojcE7WpX96RBT/64b5ccababaabcf151b24f74764a43b4/leaders-for-climate-action-logo-black.svg"
+                                            },
+                                            {
+                                                "alt": "The Climate Pledge logo",
+                                                "name": "The Climate Pledge logo",
+                                                "src": "//images.ctfassets.net/ov8o7v78mnye/3ZhXFoEAq1D9qs9EI4tAMn/d6304465bd48fb7915dc83476f60155c/the-climate-pledge.svg"
+                                            }
+                                        ],
+                                        "sectionName": "Partners",
+                                        "withBlacklaneLogo": false
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "OurServices",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "sectionName": "OurServices",
+                                        "anchorElementId": "6rzn8nkfomyjoywyx0qhw2",
+                                        "title": "Our services",
+                                        "isPanel": true,
+                                        "services": [
+                                            {
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/2EEbbY6DSnZkbfuyGnf1QY/5cc11a3a1892e05c4f00c8b1c03119d1/CTC.webp",
+                                                "imageAlt": "CTC",
+                                                "title": "City-to-city rides",
+                                                "description": "Your stress-free solution for long-distance rides with professional chauffeurs across the globe.",
+                                                "link": { "href": "/en/city-to-city/", "text": "Learn more" },
+                                                "newBadge": false,
+                                                "newTab": true,
+                                                "isSeo": false
+                                            },
+                                            {
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/7qy2SHH2747SCjkwNmWMG1/dfc1fe0fd7fc87b50ee3fb55f553d520/CH.jpg",
+                                                "imageAlt": "CH",
+                                                "title": "Chauffeur hailing",
+                                                "description": "Enjoy the quality of a traditional chauffeur, with the convenience of riding within minutes of booking.",
+                                                "link": { "href": "/en/chauffeur-hailing/", "text": "Learn more" },
+                                                "newBadge": true,
+                                                "newTab": true,
+                                                "isSeo": false
+                                            },
+                                            {
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/6yMUqFplbEiRd5JHNWNAsM/fb7725cb2938a62346323ea314376b46/AT.jpg",
+                                                "imageAlt": "AT",
+                                                "title": "Airport transfers",
+                                                "description": "With additional wait time and flight tracking in case of delays, our service is optimized to make every airport transfer a breeze.",
+                                                "link": { "href": "/en/airport-transfer/", "text": "Learn more" },
+                                                "newTab": true,
+                                                "isSeo": false
+                                            },
+                                            {
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/4djvLcf0zvncORTn6eFFwP/7a9941e1689df86166cc9daa082e8d41/Blacklane-London-Social-13_Hourly.jpg",
+                                                "imageAlt": "Blacklane-London-Social-13 Hourly",
+                                                "title": "Hourly and full day hire",
+                                                "description": "For by-the-hour bookings or daily chauffeur hire, choose one of our tailored services for total flexibility, reliability and comfort.",
+                                                "link": { "href": "/en/hourly-car-service/", "text": "Learn more" },
+                                                "newTab": true,
+                                                "isSeo": false
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "LongDistanceRidesLanding",
+                                "aggregated": false,
+                                "sectionsProps": [
+                                    {
+                                        "anchorElementId": "routes",
+                                        "bookNowLink": "/en/city-to-city/",
+                                        "citiesData": [
+                                            {
+                                                "city": "New York",
+                                                "imageUrl": "https://images.ctfassets.net/ov8o7v78mnye/6RMo2vd8ZO6Q8a28ueWQKy/8f7ab73d521e854d0fd60e04bb2e3dc0/new_york.jpg?h=250",
+                                                "ldrCityPageLink": "/en/countries/us/new-york/chauffeur-service/"
+                                            },
+                                            {
+                                                "city": "London",
+                                                "imageUrl": "https://images.ctfassets.net/ov8o7v78mnye/5yCNBv190AI6oAYWiEiUoY/7ec09bb6e24efb79306b112681f43429/london.jpg?h=250",
+                                                "ldrCityPageLink": "/en/countries/uk/london/chauffeur-service/"
+                                            },
+                                            {
+                                                "city": "Paris",
+                                                "imageUrl": "https://images.ctfassets.net/ov8o7v78mnye/3CPEPDD4negGa4s4Eii4qu/cd924f547e994855f60415343d6b6521/paris.jpg",
+                                                "ldrCityPageLink": "/en/countries/france/paris/chauffeur-service/"
+                                            },
+                                            {
+                                                "city": "Dubai",
+                                                "imageUrl": "https://images.ctfassets.net/ov8o7v78mnye/I066HOHnciYmIIAWCaIaa/6445a014eac5f045721acbf4d39d9719/dubai.jpg",
+                                                "ldrCityPageLink": "/en/countries/uae/dubai/chauffeur-service/"
+                                            }
+                                        ],
+                                        "citiesId": "4UKTVH1ZRfEnxhFlzfTy4t",
+                                        "routesData": [
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Philadelphia",
+                                                "currency": "USD",
+                                                "distance": 95,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 355,
+                                                "unitMeasure": "mi",
+                                                "ldrCityPageLink": "/en/city-to-city/new-york-philadelphia/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Oxford",
+                                                "currency": "GBP",
+                                                "distance": 96,
+                                                "duration": "1h 45m",
+                                                "oneWayPrice": 165,
+                                                "unitMeasure": "km",
+                                                "ldrCityPageLink": "/en/city-to-city/london-oxford/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Reims",
+                                                "currency": "EUR",
+                                                "distance": 145,
+                                                "duration": "2h 15m",
+                                                "oneWayPrice": 250,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Abu Dhabi",
+                                                "currency": "AED",
+                                                "distance": 136,
+                                                "duration": "1h 15m",
+                                                "oneWayPrice": 780,
+                                                "unitMeasure": "km",
+                                                "ldrCityPageLink": "/en/city-to-city/abu-dhabi-dubai/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "East Hampton",
+                                                "currency": "USD",
+                                                "distance": 109,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 360,
+                                                "unitMeasure": "mi",
+                                                "ldrCityPageLink": "/en/city-to-city/new-york-east-hampton/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Manchester",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Liverpool",
+                                                "currency": "GBP",
+                                                "distance": 57,
+                                                "duration": "1h",
+                                                "oneWayPrice": 105,
+                                                "unitMeasure": "km",
+                                                "ldrCityPageLink": "/en/city-to-city/manchester-liverpool/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Nice",
+                                                "region": "Europe",
+                                                "dropoff": "Saint Tropez",
+                                                "currency": "EUR",
+                                                "distance": 112,
+                                                "duration": "1h 40m",
+                                                "oneWayPrice": 370,
+                                                "unitMeasure": "km",
+                                                "ldrCityPageLink": "/en/city-to-city/nice-saint-tropez/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Brisbane",
+                                                "region": "Australia",
+                                                "dropoff": "Gold Coast",
+                                                "currency": "USD",
+                                                "distance": 79,
+                                                "duration": "1h",
+                                                "oneWayPrice": 225,
+                                                "unitMeasure": "km",
+                                                "ldrCityPageLink": "/en/city-to-city/brisbane-gold-coast/"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Zurich",
+                                                "region": "Europe",
+                                                "dropoff": "St. Moritz",
+                                                "currency": "EUR",
+                                                "distance": 212,
+                                                "duration": "2h 50m",
+                                                "oneWayPrice": 595,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Beijing",
+                                                "region": "Other",
+                                                "dropoff": "Tianjin",
+                                                "currency": "USD",
+                                                "distance": 151,
+                                                "duration": "2h",
+                                                "oneWayPrice": 275,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Vancouver",
+                                                "region": "Americas",
+                                                "dropoff": "Whistler",
+                                                "currency": "USD",
+                                                "distance": 122,
+                                                "duration": "1h 36m",
+                                                "oneWayPrice": 325,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Los Angeles",
+                                                "region": "Americas",
+                                                "dropoff": "Santa Barbara",
+                                                "currency": "USD",
+                                                "distance": 95,
+                                                "duration": "2h",
+                                                "oneWayPrice": 285,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Southampton",
+                                                "currency": "GBP",
+                                                "distance": 129,
+                                                "duration": "2h",
+                                                "oneWayPrice": 230,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Munich",
+                                                "region": "Europe",
+                                                "dropoff": "Frankfurt",
+                                                "currency": "EUR",
+                                                "distance": 393,
+                                                "duration": "4h 20m",
+                                                "oneWayPrice": 680,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Naples",
+                                                "region": "Europe",
+                                                "dropoff": "Positano",
+                                                "currency": "EUR",
+                                                "distance": 63,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 205,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Austin",
+                                                "region": "Americas",
+                                                "dropoff": "San Antonio",
+                                                "currency": "USD",
+                                                "distance": 81,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 315,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Austin",
+                                                "region": "Americas",
+                                                "dropoff": "Houston",
+                                                "currency": "USD",
+                                                "distance": 167,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 550,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Bangkok",
+                                                "region": "Asia",
+                                                "dropoff": "Pattaya",
+                                                "currency": "USD",
+                                                "distance": 150,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 235,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Chicago",
+                                                "region": "Americas",
+                                                "dropoff": "Milwaukee",
+                                                "currency": "USD",
+                                                "distance": 93,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 255,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Los Angeles",
+                                                "region": "Americas",
+                                                "dropoff": "San Diego",
+                                                "currency": "USD",
+                                                "distance": 122,
+                                                "duration": "2h 10m",
+                                                "oneWayPrice": 375,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dublin",
+                                                "region": "Europe",
+                                                "dropoff": "Belfast",
+                                                "currency": "EUR",
+                                                "distance": 168,
+                                                "duration": "2h 10m",
+                                                "oneWayPrice": 295,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dublin",
+                                                "region": "Europe",
+                                                "dropoff": "Galway",
+                                                "currency": "EUR",
+                                                "distance": 209,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 425,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dublin",
+                                                "region": "Europe",
+                                                "dropoff": "Shannon",
+                                                "currency": "EUR",
+                                                "distance": 225,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 280,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Düsseldorf",
+                                                "region": "Europe",
+                                                "dropoff": "Cologne",
+                                                "currency": "EUR",
+                                                "distance": 45,
+                                                "duration": "55m",
+                                                "oneWayPrice": 110,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Florence",
+                                                "region": "Europe",
+                                                "dropoff": "Rome",
+                                                "currency": "EUR",
+                                                "distance": 278,
+                                                "duration": "3h 25m",
+                                                "oneWayPrice": 500,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Florence",
+                                                "region": "Europe",
+                                                "dropoff": "Bologna",
+                                                "currency": "EUR",
+                                                "distance": 111,
+                                                "duration": "1h 45m",
+                                                "oneWayPrice": 255,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Fort Lauderdale",
+                                                "region": "Americas",
+                                                "dropoff": "Palm Beach",
+                                                "currency": "USD",
+                                                "distance": 47,
+                                                "duration": "50m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Fort Lauderdale",
+                                                "region": "Americas",
+                                                "dropoff": "Tampa",
+                                                "currency": "USD",
+                                                "distance": 266,
+                                                "duration": "3h 50m",
+                                                "oneWayPrice": 450,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Fort Lauderdale",
+                                                "region": "Americas",
+                                                "dropoff": "Orlando",
+                                                "currency": "USD",
+                                                "distance": 215,
+                                                "duration": "3h 10m",
+                                                "oneWayPrice": 600,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Fort Lauderdale",
+                                                "region": "Americas",
+                                                "dropoff": "Miami",
+                                                "currency": "USD",
+                                                "distance": 29,
+                                                "duration": "45m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Houston",
+                                                "region": "Americas",
+                                                "dropoff": "Austin",
+                                                "currency": "USD",
+                                                "distance": 167,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 545,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Bristol",
+                                                "currency": "GBP",
+                                                "distance": 192,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 300,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Cambridge",
+                                                "currency": "GBP",
+                                                "distance": 100,
+                                                "duration": "1h 55m",
+                                                "oneWayPrice": 200,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Birmingham",
+                                                "currency": "GBP",
+                                                "distance": 191,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 280,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Manchester",
+                                                "currency": "GBP",
+                                                "distance": 325,
+                                                "duration": "4h 10m",
+                                                "oneWayPrice": 520,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Brighton",
+                                                "currency": "GBP",
+                                                "distance": 105,
+                                                "duration": "2h 10m",
+                                                "oneWayPrice": 220,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Liverpool",
+                                                "currency": "GBP",
+                                                "distance": 360,
+                                                "duration": "4h 30m",
+                                                "oneWayPrice": 515,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Coventry",
+                                                "currency": "GBP",
+                                                "distance": 178,
+                                                "duration": "2h 20m",
+                                                "oneWayPrice": 330,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Los Angeles",
+                                                "region": "Americas",
+                                                "dropoff": "Palm Springs",
+                                                "currency": "USD",
+                                                "distance": 107,
+                                                "duration": "1h 45m",
+                                                "oneWayPrice": 410,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Los Angeles",
+                                                "region": "Americas",
+                                                "dropoff": "Anaheim",
+                                                "currency": "USD",
+                                                "distance": 33,
+                                                "duration": "40m",
+                                                "oneWayPrice": 185,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Manchester",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Leeds",
+                                                "currency": "GBP",
+                                                "distance": 73,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 130,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Miami",
+                                                "region": "Americas",
+                                                "dropoff": "Fort Lauderdale",
+                                                "currency": "USD",
+                                                "distance": 29,
+                                                "duration": "45m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Miami",
+                                                "region": "Americas",
+                                                "dropoff": "Palm Beach",
+                                                "currency": "USD",
+                                                "distance": 72,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 235,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Miami",
+                                                "region": "Americas",
+                                                "dropoff": "Orlando",
+                                                "currency": "USD",
+                                                "distance": 235,
+                                                "duration": "3h 30m",
+                                                "oneWayPrice": 510,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Miami",
+                                                "region": "Americas",
+                                                "dropoff": "Tampa",
+                                                "currency": "USD",
+                                                "distance": 281,
+                                                "duration": "4h 10m",
+                                                "oneWayPrice": 700,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Naples",
+                                                "region": "Europe",
+                                                "dropoff": "Sorrento",
+                                                "currency": "EUR",
+                                                "distance": 54,
+                                                "duration": "1h 10m",
+                                                "oneWayPrice": 120,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Naples",
+                                                "region": "Europe",
+                                                "dropoff": "Rome",
+                                                "currency": "EUR",
+                                                "distance": 227,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 440,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Boston",
+                                                "currency": "USD",
+                                                "distance": 216,
+                                                "duration": "3h 45m",
+                                                "oneWayPrice": 720,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Washington D.C.",
+                                                "currency": "USD",
+                                                "distance": 226,
+                                                "duration": "4h",
+                                                "oneWayPrice": 845,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Greenport",
+                                                "currency": "USD",
+                                                "distance": 100,
+                                                "duration": "2h 15m",
+                                                "oneWayPrice": 360,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Montauk",
+                                                "currency": "USD",
+                                                "distance": 118,
+                                                "duration": "2h 45m",
+                                                "oneWayPrice": 440,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Greenwich",
+                                                "currency": "USD",
+                                                "distance": 35,
+                                                "duration": "1h",
+                                                "oneWayPrice": 170,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Atlantic City",
+                                                "currency": "USD",
+                                                "distance": 130,
+                                                "duration": "2h 20m",
+                                                "oneWayPrice": 410,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Palm Beach",
+                                                "region": "Americas",
+                                                "dropoff": "Miami",
+                                                "currency": "USD",
+                                                "distance": 72,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 235,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Palm Beach",
+                                                "region": "Americas",
+                                                "dropoff": "Tampa",
+                                                "currency": "USD",
+                                                "distance": 209,
+                                                "duration": "3h 25m",
+                                                "oneWayPrice": 555,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Palm Beach",
+                                                "region": "Americas",
+                                                "dropoff": "Orlando",
+                                                "currency": "USD",
+                                                "distance": 173,
+                                                "duration": "3h 30m",
+                                                "oneWayPrice": 415,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Palm Beach",
+                                                "region": "Americas",
+                                                "dropoff": "Fort Lauderdale",
+                                                "currency": "USD",
+                                                "distance": 47,
+                                                "duration": "50m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Le Havre",
+                                                "currency": "EUR",
+                                                "distance": 206,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 440,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Nantes",
+                                                "currency": "EUR",
+                                                "distance": 389,
+                                                "duration": "4h",
+                                                "oneWayPrice": 745,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Clermont Ferrand",
+                                                "currency": "EUR",
+                                                "distance": 428,
+                                                "duration": "4h 25m",
+                                                "oneWayPrice": 810,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Angers",
+                                                "currency": "EUR",
+                                                "distance": 296,
+                                                "duration": "3h 10m",
+                                                "oneWayPrice": 570,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Bayeux",
+                                                "currency": "EUR",
+                                                "distance": 271,
+                                                "duration": "3h 20m",
+                                                "oneWayPrice": 590,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Caen",
+                                                "currency": "EUR",
+                                                "distance": 244,
+                                                "duration": "3h",
+                                                "oneWayPrice": 645,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Le Mans",
+                                                "currency": "EUR",
+                                                "distance": 209,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 360,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Lille",
+                                                "currency": "EUR",
+                                                "distance": 226,
+                                                "duration": "2h 50m",
+                                                "oneWayPrice": 425,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Lyon",
+                                                "currency": "EUR",
+                                                "distance": 466,
+                                                "duration": "5h",
+                                                "oneWayPrice": 580,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Rennes",
+                                                "currency": "EUR",
+                                                "distance": 355,
+                                                "duration": "3h 50m",
+                                                "oneWayPrice": 705,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Rome",
+                                                "region": "Europe",
+                                                "dropoff": "Sorrento",
+                                                "currency": "EUR",
+                                                "distance": 267,
+                                                "duration": "3h 30m",
+                                                "oneWayPrice": 490,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Rouen",
+                                                "currency": "EUR",
+                                                "distance": 141,
+                                                "duration": "2h",
+                                                "oneWayPrice": 275,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Orleans",
+                                                "currency": "EUR",
+                                                "distance": 133,
+                                                "duration": "1h 55min",
+                                                "oneWayPrice": 275,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Rome",
+                                                "region": "Europe",
+                                                "dropoff": "Positano",
+                                                "currency": "EUR",
+                                                "distance": 276,
+                                                "duration": "3h 45m",
+                                                "oneWayPrice": 495,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Rome",
+                                                "region": "Europe",
+                                                "dropoff": "Naples",
+                                                "currency": "EUR",
+                                                "distance": 227,
+                                                "duration": "2h 50m",
+                                                "oneWayPrice": 440,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Rome",
+                                                "region": "Europe",
+                                                "dropoff": "Florence",
+                                                "currency": "EUR",
+                                                "distance": 275,
+                                                "duration": "3h 11m",
+                                                "oneWayPrice": 500,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "Europe",
+                                                "dropoff": "Bournemouth",
+                                                "currency": "GBP",
+                                                "distance": 186,
+                                                "duration": "2h 30m",
+                                                "oneWayPrice": 270,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "Europe",
+                                                "dropoff": "Canterbury",
+                                                "currency": "GBP",
+                                                "distance": 101,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "Europe",
+                                                "dropoff": "Cardiff",
+                                                "currency": "GBP",
+                                                "distance": 101,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Cheltenham",
+                                                "currency": "GBP",
+                                                "distance": 176,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 265,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Colchester",
+                                                "currency": "GBP",
+                                                "distance": 107,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 185,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Dover",
+                                                "currency": "GBP",
+                                                "distance": 125,
+                                                "duration": "2h",
+                                                "oneWayPrice": 195,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Leeds",
+                                                "currency": "GBP",
+                                                "distance": 315,
+                                                "duration": "4h 30m",
+                                                "oneWayPrice": 450,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Leicester",
+                                                "currency": "GBP",
+                                                "distance": 170,
+                                                "duration": "2h 40m",
+                                                "oneWayPrice": 260,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Milton Keynes",
+                                                "currency": "GBP",
+                                                "distance": 91,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 165,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Northampton",
+                                                "currency": "GBP",
+                                                "distance": 110,
+                                                "duration": "2h",
+                                                "oneWayPrice": 190,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Norwich",
+                                                "currency": "GBP",
+                                                "distance": 190,
+                                                "duration": "3h 10m",
+                                                "oneWayPrice": 285,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Portsmouth",
+                                                "currency": "GBP",
+                                                "distance": 133,
+                                                "duration": "2h 10m",
+                                                "oneWayPrice": 215,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Reading",
+                                                "currency": "GBP",
+                                                "distance": 69,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 130,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Baltimore",
+                                                "currency": "USD",
+                                                "distance": 191,
+                                                "duration": "3h 20m",
+                                                "oneWayPrice": 640,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "New Haven",
+                                                "currency": "USD",
+                                                "distance": 82,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 295,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Uncasville",
+                                                "currency": "USD",
+                                                "distance": 128,
+                                                "duration": "2h 38m",
+                                                "oneWayPrice": 470,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Basingstoke",
+                                                "currency": "GBP",
+                                                "distance": 83,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 165,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Ipswich",
+                                                "currency": "GBP",
+                                                "distance": 138,
+                                                "duration": "2h 38m",
+                                                "oneWayPrice": 220,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Ajman",
+                                                "currency": "AED",
+                                                "distance": 41,
+                                                "duration": "56m",
+                                                "oneWayPrice": 820,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Al Ain",
+                                                "currency": "AED",
+                                                "distance": 147,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 1140,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Fujairah",
+                                                "currency": "AED",
+                                                "distance": 109,
+                                                "duration": "1h 15m",
+                                                "oneWayPrice": 1160,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Ras Al Khaimah",
+                                                "currency": "AED",
+                                                "distance": 119,
+                                                "duration": "1h 26m",
+                                                "oneWayPrice": 980,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Sharjah",
+                                                "currency": "AED",
+                                                "distance": 29,
+                                                "duration": "30m",
+                                                "oneWayPrice": 720,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Umm Al Quwain",
+                                                "currency": "AED",
+                                                "distance": 54,
+                                                "duration": "45m",
+                                                "oneWayPrice": 1040,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Albany",
+                                                "currency": "USD",
+                                                "distance": 172,
+                                                "duration": "3h 7m",
+                                                "oneWayPrice": 680,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Binghamton",
+                                                "currency": "USD",
+                                                "distance": 200,
+                                                "duration": "3h 37m",
+                                                "oneWayPrice": 785,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Darien",
+                                                "currency": "USD",
+                                                "distance": 123,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 180,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Fairfield",
+                                                "currency": "USD",
+                                                "distance": 149,
+                                                "duration": "3h 7m",
+                                                "oneWayPrice": 205,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Hartford",
+                                                "currency": "USD",
+                                                "distance": 143,
+                                                "duration": "2h 50m",
+                                                "oneWayPrice": 425,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "New Canaan",
+                                                "currency": "USD",
+                                                "distance": 135,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 195,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Princeton",
+                                                "currency": "USD",
+                                                "distance": 135,
+                                                "duration": "1h 20m",
+                                                "oneWayPrice": 195,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Providence",
+                                                "currency": "USD",
+                                                "distance": 212,
+                                                "duration": "3h 50m",
+                                                "oneWayPrice": 690,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Westport",
+                                                "currency": "USD",
+                                                "distance": 135,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 195,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "New York",
+                                                "region": "Americas",
+                                                "dropoff": "Worcester",
+                                                "currency": "USD",
+                                                "distance": 193,
+                                                "duration": "3h 30m",
+                                                "oneWayPrice": 700,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "London",
+                                                "region": "United Kingdom",
+                                                "dropoff": "York",
+                                                "currency": "GBP",
+                                                "distance": 212,
+                                                "duration": "4h 10m",
+                                                "oneWayPrice": 600,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Disneyland Paris",
+                                                "currency": "EUR",
+                                                "distance": 44,
+                                                "duration": "40min",
+                                                "oneWayPrice": 100,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Glasgow",
+                                                "region": "United Kingdom",
+                                                "dropoff": "Edinburgh",
+                                                "currency": "GBP",
+                                                "distance": 53,
+                                                "duration": "1h 38m",
+                                                "oneWayPrice": 155,
+                                                "unitMeasure": "mi"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Rennes Airport",
+                                                "currency": "EUR",
+                                                "distance": 352,
+                                                "duration": "3h 45min",
+                                                "oneWayPrice": 845,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Abu Dhabi",
+                                                "region": "Other",
+                                                "dropoff": "Dubai",
+                                                "currency": "AED",
+                                                "distance": 160,
+                                                "duration": "1h 55m",
+                                                "oneWayPrice": 940,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Abu Dhabi Airport",
+                                                "region": "Other",
+                                                "dropoff": "Dubai",
+                                                "currency": "AED",
+                                                "distance": 116,
+                                                "duration": "1h 25m",
+                                                "oneWayPrice": 940,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Ajman",
+                                                "currency": "AED",
+                                                "distance": 34,
+                                                "duration": "40m",
+                                                "oneWayPrice": 840,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Al Ain",
+                                                "currency": "AED",
+                                                "distance": 147,
+                                                "duration": "1h 50m",
+                                                "oneWayPrice": 940,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Fujairah",
+                                                "currency": "AED",
+                                                "distance": 109,
+                                                "duration": "1h 15m",
+                                                "oneWayPrice": 960,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Ras Al Khaimah",
+                                                "currency": "AED",
+                                                "distance": 100,
+                                                "duration": "1h 15m",
+                                                "oneWayPrice": 940,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Sharjah",
+                                                "currency": "AED",
+                                                "distance": 14,
+                                                "duration": "22m",
+                                                "oneWayPrice": 660,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Dubai",
+                                                "region": "Other",
+                                                "dropoff": "Umm Al Quwain",
+                                                "currency": "AED",
+                                                "distance": 54,
+                                                "duration": "45m",
+                                                "oneWayPrice": 890,
+                                                "unitMeasure": "km"
+                                            },
+                                            {
+                                                "active": false,
+                                                "pickup": "Paris",
+                                                "region": "Europe",
+                                                "dropoff": "Fontainebleau",
+                                                "currency": "EUR",
+                                                "distance": 69,
+                                                "duration": "1h 30m",
+                                                "oneWayPrice": 145,
+                                                "unitMeasure": "km"
+                                            }
+                                        ],
+                                        "routesId": "66xL7BY3xjBvIJspVHRckf",
+                                        "sectionName": "LongDistanceRidesLanding",
+                                        "topCitiesCount": 4,
+                                        "topCitiesLink": "/city-to-city/routes/",
+                                        "topRoutesCount": 8,
+                                        "topRoutesLink": "/city-to-city/routes/",
+                                        "showTopRoutesPrice": false,
+                                        "showTopCityPrice": false
+                                    }
+                                ]
+                            },
+                            {
+                                "sectionName": "Benefits",
+                                "aggregated": true,
+                                "sectionsProps": [
+                                    {
+                                        "anchorElementId": "benefits",
+                                        "sectionName": "Benefits",
+                                        "usPs": [
+                                            {
+                                                "title": "Safety first",
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/2gUt2Ywe94RQTcajGHmG97/79558b3c62ec69f3ffe4b3fe61680b28/shield-check.svg",
+                                                "description": "Travel confidently knowing your safety is our top priority.  We handle every detail with care to make sure your journey is nothing short of exceptional.",
+                                                "imageAlt": "An outline of a shield with a check mark in the middle."
+                                            },
+                                            {
+                                                "title": "Private travel solutions",
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/1vprSNER4zLt0hDlaeBQUp/43c3253616d03a046f5f05a6f74f6037/car.svg",
+                                                "description": "Discover your one-stop travel shop: long-distance rides, one way or return, by the hour, airport transfers, and more.",
+                                                "imageAlt": "Outline of the front view of a car"
+                                            },
+                                            {
+                                                "title": "Sustainable travel",
+                                                "image": "//images.ctfassets.net/ov8o7v78mnye/5Ltt2XJOYgNKVawcoM2sTl/9a3b9a39a80ab144e4b3be8ef4bd6e0d/leaf.svg",
+                                                "description": "Breathe easy knowing all ride emissions are offset, as part of our global carbon offset program — the industry’s first.",
+                                                "imageAlt": "An outline of a leaf."
+                                            }
+                                        ],
+                                        "columns": null
+                                    }
+                                ]
+                            }
+                        ],
+                        "modals": [],
+                        "configurations": { "baseUrl": "//www.blacklane.com", "locale": "en", "active": "/en/" },
+                        "publishedAt": null,
+                        "meta": {
+                            "updatedAt": "2025-12-19T12:32:55.865Z",
+                            "description": "Take your travel to the next level and book professional chauffeurs at the touch of a button for all your global trips.",
+                            "title": "Blacklane Global Chauffeur Service | Upgrade Your Travels",
+                            "canonical": "https://www.blacklane.com/en/",
+                            "noIndex": false,
+                            "noFollow": false,
+                            "keywords": "black car, chauffeur hire, taxi alternative"
+                        },
+                        "pagePath": "/en/",
+                        "headerMenuEntries": [
+                            [
+                                { "text": "City-to-City rides", "href": "/city-to-city/" },
+                                { "text": "Chauffeur hailing", "href": "/chauffeur-hailing/" },
+                                { "text": "Airport transfers", "href": "/airport-transfer/" },
+                                { "text": "Hourly hire", "href": "/hourly-car-service/" },
+                                { "text": "Chauffeur service", "href": "chauffeur-service/" },
+                                { "text": "Limousine service", "href": "limousine-service/" }
+                            ],
+                            [
+                                { "text": "Overview", "href": "business/" },
+                                { "text": "Corporations", "href": "corporations/" },
+                                { "text": "Travel agencies", "href": "/travel-agencies/" },
+                                { "text": "Strategic partnerships", "href": "strategic-partnerships/" }
+                            ]
+                        ],
+                        "footerMenuEntries": [
+                            [
+                                { "text": "How Blacklane works", "href": "about/" },
+                                { "text": "Careers", "href": "career/" },
+                                { "text": "Press", "href": "press/releases/" },
+                                { "text": "Blog", "href": "https://www.blacklane.com/en/blog/" },
+                                { "text": "Green initiatives", "href": "sustainability/" },
+                                { "text": "Become a chauffeur partner", "href": "partners/" }
+                            ],
+                            [
+                                { "text": "Overview", "href": "business/" },
+                                { "text": "Corporations", "href": "corporations/" },
+                                { "text": "Travel agencies", "href": "travel-agencies/" },
+                                { "text": "Strategic partnerships", "href": "strategic-partnerships/" }
+                            ],
+                            [
+                                { "text": "New York", "href": "countries/us/new-york/airport-transfer/" },
+                                { "text": "London", "href": "countries/uk/london/airport-transfer/" },
+                                { "text": "Berlin", "href": "countries/germany/berlin/airport-transfer/" },
+                                { "text": "Los Angeles", "href": "countries/us/los-angeles/airport-transfer/" },
+                                { "text": "Paris", "href": "countries/france/paris/airport-transfer/" },
+                                { "text": "All cities", "href": "cities/" }
+                            ],
+                            [
+                                { "text": "City-to-city rides", "href": "city-to-city/" },
+                                { "text": "Limousine service", "href": "limousine-service/" },
+                                { "text": "Chauffeur service", "href": "chauffeur-service/" },
+                                { "text": "Private car service", "href": "car-service/" },
+                                { "text": "Ground transportation", "href": "ground-transportation/" },
+                                { "text": "Airport transfer", "href": "airport-transfer/" },
+                                { "text": "All countries", "href": "countries/" }
+                            ],
+                            [
+                                { "text": "New York - East Hampton", "href": "city-to-city/new-york-east-hampton/" },
+                                { "text": "Los Angeles - San Diego", "href": "city-to-city/los-angeles-san-diego/" },
+                                { "text": "Miami - Palm Beach", "href": "city-to-city/miami-palm-beach/" },
+                                { "text": "London - Bristol", "href": "city-to-city/london-bristol/" },
+                                { "text": "Dubai - Abu Dhabi", "href": "city-to-city/abu-dhabi-dubai/" },
+                                { "text": "Paris - Reims", "href": "city-to-city/paris-reims/" }
+                            ]
+                        ],
+                        "bannerData": [],
+                        "organizationSchema": {
+                            "url": "https://www.blacklane.com/en/",
+                            "logo": "https://images.ctfassets.net/ov8o7v78mnye/5VvkooQxAjFochbjBvrzi1/4feaec3b538b9ea1b75db7b4e2e6db32/Blacklane_LogoSymbol_700px.jpg",
+                            "name": "Blacklane",
+                            "@type": "Organization",
+                            "sameAs": [
+                                "https://www.facebook.com/blacklane",
+                                "https://twitter.com/blacklane",
+                                "https://www.instagram.com/blacklane/",
+                                "https://www.linkedin.com/company/blacklane-gmbh/",
+                                "https://www.youtube.com/user/blacklanelimo"
+                            ],
+                            "slogan": "Upgrade Your Travels",
+                            "address": {
+                                "@type": "PostalAddress",
+                                "postalCode": "10827",
+                                "streetAddress": "Feurigstrasse 59",
+                                "addressCountry": "DE",
+                                "addressLocality": "Berlin"
+                            },
+                            "founder": { "name": "Jens Wohltorf", "@type": "Person" },
+                            "@context": "http://schema.org",
+                            "description": "Blacklane's global chauffeur service brings peace of mind to travelers as they move through a fast-paced world."
+                        },
+                        "isRootPath": true,
+                        "contentfulContext": {
+                            "entry": { "fields": { "urlPath": "/", "references": [] } },
+                            "localizedEntry": {
+                                "fields": {
+                                    "urlPath": {
+                                        "es-ES": "/",
+                                        "ja-JP": "/",
+                                        "de-DE": "/",
+                                        "en-US": "/",
+                                        "fr": "/",
+                                        "zh": "/"
+                                    },
+                                    "references": {}
+                                }
+                            }
+                        }
+                    },
+                    "__N_SSP": true
+                },
+                "page": "/[[...path]]",
+                "query": {},
+                "buildId": "web-static.175da2f",
+                "assetPrefix": "https://static.blacklane.com/seo",
+                "isFallback": false,
+                "isExperimentalCompile": false,
+                "gssp": true,
+                "locale": "en",
+                "locales": ["default", "en", "de", "fr", "zh", "es", "ja"],
+                "defaultLocale": "default",
+                "scriptLoader": []
+            }
